@@ -1,4 +1,4 @@
-This wiki is under construction. Many topics need your help!
+Many topics need your help -- Feel free to edit!
 
 # Consumer topics
 
