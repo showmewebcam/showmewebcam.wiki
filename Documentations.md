@@ -17,3 +17,4 @@ Some other interesting resources:
 
 - [Jeff Geerling's code/video](https://github.com/geerlingguy/pi-webcam)
 - [Hackaday's post on Raspberry Pi webcam](https://hackaday.com/2020/11/30/usb-webcams-out-of-stock-make-one-with-a-raspberry-pi-and-hq-camera-module/)
+- [David Hunt's guide](http://www.davidhunt.ie/raspberry-pi-zero-with-pi-camera-as-usb-webcam/)
