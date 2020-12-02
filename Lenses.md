@@ -1,6 +1,6 @@
 # Available lenses and comparison
 
-You'll have at least the choice to get the lenses from the Pi foundation. 
+You'll have at least the choice to [get the lenses from the Pi foundation](https://learn.adafruit.com/raspberry-pi-hq-camera-lenses). 
 
 - The 6mm lens has a very shallow depth of view so you'll be easily out of focus, and its distortion is bad.
 
