@@ -3,7 +3,7 @@
 There are many lenses to choose from, most basically you want to look out for a lens with a C-Mount or a CS-Mount. There are also other adapters out there, e.g. M12, you can use. Let us know if you happened to try a lens or want to add a comment to this list.
 
 
-Lens | Mount | Comments
+Lens | Mount | Notes
 --- | --- | ---
 16mm 10MP Telephoto Lens for Raspberry Pi HQ Camera | C-Mount | No distortions, nice bokeh but the shortest in-focus range seems to be pretty far
 6mm 3MP Wide Angle Lens for Raspberry Pi HQ Camera | CS-Mount | Very shallow depth of view so you'll be easily out of focus, and its distortion and quality is bad.
