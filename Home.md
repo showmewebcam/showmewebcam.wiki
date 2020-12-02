@@ -6,4 +6,4 @@ This wiki is under construction. Many topics need your help!
 
 # Technical topics
 
-## [[Develop]] | [[Documentations]]
+## [[How to contribute]] | [[Documentations]]
