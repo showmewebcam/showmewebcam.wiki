@@ -12,3 +12,8 @@ Code:
 - [Buildroot all-in-one manual](https://buildroot.org/downloads/manual/manual.html)
 - [Linux v4l2 docs](https://github.com/raspberrypi/linux/blob/rpi-5.4.y/Documentation/media/uapi/v4l/dev-osd.rst)
 - [UVC-Gadget code](https://github.com/peterbay/uvc-gadget)
+
+Some other interesting resources:
+
+- [Jeff Geerling's code/video](https://github.com/geerlingguy/pi-webcam)
+- [Hackaday's post on Raspberry Pi webcam](https://hackaday.com/2020/11/30/usb-webcams-out-of-stock-make-one-with-a-raspberry-pi-and-hq-camera-module/)
