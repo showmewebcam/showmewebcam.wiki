@@ -1,7 +1,9 @@
+This wiki is under construction. Many topics need your help!
+
 # Consumer topics
 
-## [[Cases]] | [[Lenses]] | [[Tweaks]]
+## [[Cases]] | [[Lenses]]
 
 # Technical topics
 
-## [[Tweaks]] | [[Hacks]]
+## [[Develop]] | [[Documentations]]
