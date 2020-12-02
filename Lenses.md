@@ -1,9 +1,17 @@
 # Available lenses and comparison
 
-You'll have at least the choice to [get the lenses from the Pi foundation](https://learn.adafruit.com/raspberry-pi-hq-camera-lenses). 
+There are many lenses to choose from, most basically you want to look out for a lens with a C-Mount or a CS-Mount. There are also other adapters out there, e.g. M12, you can use. Let us know if you happened to try a lens or want to add a comment to this list.
 
-- The 6mm lens has a very shallow depth of view so you'll be easily out of focus, and its distortion is bad.
 
-- The 16mm lens doesn't have distortion, but the shortest in-focus range seems to be pretty far.
+Lens | Mount | Comments
+--- | --- | ---
+16mm 10MP Telephoto Lens for Raspberry Pi HQ Camera | C-Mount | No distortions, nice bokeh but the shortest in-focus range seems to be pretty far
+6mm 3MP Wide Angle Lens for Raspberry Pi HQ Camera | CS-Mount | Very shallow depth of view so you'll be easily out of focus, and its distortion and quality is bad.
+Commonlands Portrait 6.0mm M12 Lens | M12 (adapter) |
+Fujinon DF6HA-1B 6mm 1.2 | C-Mount | Don't let the 1B, 1S or 1 suffix confuse you, it is the same lens. 1S adds stabilization.
+Fujinon HF9HA-1B 9mm 1.4 | C-Mount | Very nice lens
+Pentax/Cosmicar 6mm 1.2 | C-Mount | Unusable under 2-2.8 aperture due to aberration and glaring. Very nice above.
 
-One option is to use a M12 lens with adapters. [Max Henkart from Commonlands has a fantastic review on the third party lens that he sells here](https://commonlands.com/blogs/camera-engineering/raspi-video-conferencing).
+## Links to lens reviews
+
+- [Max Henkart, M12 Lenses for a Raspberry Pi High Quality Video Conferencing Camera](https://commonlands.com/blogs/camera-engineering/raspi-video-conferencing).
