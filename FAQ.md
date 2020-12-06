@@ -2,7 +2,7 @@
 
 The showmewebcam image is about 50mb uncompressed. Hence any SD card with more than 64mb should be fine.
 
-## What cases can I use?
+## What cases/mounting plates can I use?
 
 Have a look at our Overview [here](https://github.com/showmewebcam/showmewebcam/wiki/Cases)
 
