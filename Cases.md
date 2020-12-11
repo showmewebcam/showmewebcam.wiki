@@ -4,6 +4,7 @@ There are several cases you can choose from:
 
 - [Leonti's 3D case](https://github.com/Leonti/rpi-hq-camera-case)
 - [Patricio Gonzalez Vivo' Raspberry Pi HD Camera modular case](https://www.thingiverse.com/thing:4514771)
+- [Lilifee's Enclosure for raspberry pi zero with HQ camera](https://www.prusaprinters.org/prints/48519-raspberry-pi-zero-webcam-hq-camera)
 
 ## Buy it
 
