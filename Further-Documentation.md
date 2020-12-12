@@ -18,6 +18,7 @@ Code:
 Linux Composite-gadget:
 
 - [OpenWRT](https://openwrt.org/docs/guide-user/hardware/usb_gadget)
+- [HackPi](https://github.com/wismna/HackPi)
 
 Some other interesting resources:
 
