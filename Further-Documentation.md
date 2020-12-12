@@ -17,7 +17,7 @@ Code:
 
 Linux Composite-gadget:
 
-- [Gateworks](http://trac.gateworks.com/wiki/linux/OTG)
+- [OpenWRT](https://openwrt.org/docs/guide-user/hardware/usb_gadget)
 
 Some other interesting resources:
 
