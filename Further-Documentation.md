@@ -12,7 +12,6 @@ Code:
 - [Buildroot all-in-one manual](https://buildroot.org/downloads/manual/manual.html)
 - [Linux v4l2 docs](https://github.com/raspberrypi/linux/blob/rpi-5.4.y/Documentation/media/uapi/v4l/dev-osd.rst)
 - [UVC-Gadget docs](https://github.com/peterbay/uvc-gadget/tree/master/doc)
-
 - [UVC-Gadget code](https://github.com/peterbay/uvc-gadget)
 
 Linux Composite-gadget:
