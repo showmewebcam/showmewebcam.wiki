@@ -3,14 +3,14 @@ Understanding the structure of the build system is key to be able to develop for
 First step: Build the image.
 ==
 
-Following the building guide is the first good step. You can follow the build instructions in the [README](https://github.com/showmewebcam/showmewebcam#development--building). If you have a Ubuntu Linux system, it's probably just going to "just works," If you use Mac you can probably still build the system on your host computer, but as people working on this project don't have Macs so you're on your own. If you you Windows then you can use Linux subsystem for Windows to get by.
+Following the building guide is the first good step. You can follow the build instructions in the [README](https://github.com/showmewebcam/showmewebcam#development--building). If you have a Ubuntu Linux system, it's probably just going to "just work." If you use Mac you can probably still build the system on your host computer, but the people working on this project don't have Macs so you're on your own. If you own Windows, then you can use Linux subsystem for Windows to get by.
 
-Then you probably want to know how to build a specific module, how to add one, or how to patch a module to work as your taste. Again, don't skip building the system at least once because the next steps won't work if you can't build it in the first place!
+You will probably want to know how to build a specific module, how to add one, or how to patch a module to work to your taste. Again, don't skip building the system at least once, because the next steps won't work if you can't build it in the first place!
 
 Building the system and modules
 ==
 
-Check out a branch you want to work on. Let's say `my-special-branch`:
+Create a new branch for your changes. Let's say you choose to use `my-special-branch` for your work:
 
 ```bash
 git fetch -p
