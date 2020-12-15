@@ -1,8 +1,8 @@
-There are several cases you can choose from:
+There are several camera housing designs you can choose from:
 
 ## Make it yourself
 
-### 3D-printed case for a DIY webcam based on Raspberry Pi Zero and RPi HQ camera
+### 3D-printed housing for a DIY webcam based on Raspberry Pi Zero and RPi HQ camera
 
 <img align="left" width="300px" src="https://raw.githubusercontent.com/Leonti/rpi-hq-camera-case/master/photos/assembled.jpg">
 
@@ -13,7 +13,7 @@ https://github.com/Leonti/rpi-hq-camera-case
 <br clear="left"/>
 
 
-### Raspberry Pi HD Camera modular case
+### Raspberry Pi HD Camera modular housing
 
 <img align="left" width="300px" src="https://cdn.thingiverse.com/assets/e6/f7/96/f0/9f/featured_preview_0200.png">
 
