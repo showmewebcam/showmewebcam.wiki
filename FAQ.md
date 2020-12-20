@@ -12,6 +12,12 @@ Depending on where you set up your webcam, we recommend any focal length between
 
 Have a look at our Overview [here](https://github.com/showmewebcam/showmewebcam/wiki/Lenses)
 
+## Do I need to shut down the Pi before/when disconnecting it
+
+In our experiences, no. Showmewebcam does not use a writable root filesystem so it *almost never* writes to the SD card. You can, in fact, disconnect the power at any time and not worrying about SD card corruption. Although we have seen reports in other forums that if the Pi is up, you shouldn't cut the power down abruptly or the SD card will be bricked, but we haven't actually encountered that situation from our users.
+
+Fun fact: The camera doesn't even crash when you remove the SD card.
+
 ## My Raspberry Pi doesn't work!
 
 This could have many reasons, but here's what most people had issues with:
