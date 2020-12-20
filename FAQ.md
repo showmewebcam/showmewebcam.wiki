@@ -18,7 +18,7 @@ In our experiences, no. Showmewebcam does not use a writable root filesystem so 
 
 We have seen reports in other forums that if the Pi is up, you shouldn't cut the power down abruptly or the SD card will be bricked. However, we haven't actually encountered that situation from our users.
 
-Fun fact: The camera doesn't even crash when you remove the SD card!
+Fun fact: Most of the times, the camera doesn't even crash when you remove the SD card while it is powered up!
 
 ## My Raspberry Pi doesn't work!
 
