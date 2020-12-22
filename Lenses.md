@@ -7,7 +7,7 @@ Lens | Mount | Notes
 --- | --- | ---
 16mm 10MP Telephoto Lens for Raspberry Pi HQ Camera | C-Mount | No distortions, nice bokeh but the shortest in-focus range seems to be pretty far
 6mm 3MP Wide Angle Lens for Raspberry Pi HQ Camera | CS-Mount | Very shallow depth of view so you'll be easily out of focus, and its distortion and quality is bad.
-Commonlands Portrait 6.0mm M12 Lens | M12 (adapter) |
+Commonlands Portrait 6.0mm M12 Lens | M12 (adapter) | [See link](https://commonlands.com/blogs/camera-engineering/raspi-video-conferencing) for sample
 Fujinon DF6HA-1B 6mm 1.2 | C-Mount | Don't let the 1B, 1S or 1 suffix confuse you, it is the same lens. 1S adds stabilization.
 Fujinon HF9HA-1B 9mm 1.4 | C-Mount | Very nice lens
 Pentax/Cosmicar 6mm 1.2 | C-Mount | Unusable under 2-2.8 aperture due to aberration and glaring. Very nice above.
