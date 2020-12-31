@@ -5,6 +5,7 @@ Good documentation on the inner workings of the hardware:
 
 Lens:
 
+- [Autofocus on the 16mm lens](https://lemariva.com/blog/2020/12/raspberry-pi-hq-camera-autofocus-telephoto-lens)
 - [Commonlands' lenses review](https://commonlands.com/blogs/camera-engineering/raspi-video-conferencing): Disclaimer: The author also sells lenses.
 
 Code:
