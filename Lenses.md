@@ -11,6 +11,8 @@ Commonlands Portrait 6.0mm M12 Lens | M12 (adapter) | ?m | [See link](https://co
 Fujinon DF6HA-1B 6mm 1.2 | C-Mount | ?m | Don't let the 1B, 1S or 1 suffix confuse you, it is the same lens. 1S adds stabilization.
 Fujinon HF9HA-1B 9mm 1.4 | C-Mount | ?m | Very nice lens
 Pentax/Cosmicar 6mm 1.2 | C-Mount | ?m | Unusable under 2-2.8 aperture due to aberration and glaring. Very nice above.
+Kern Switar 5,5mm 1,6 H8 RX Bolex | C-Mount | ?m | 
+Tamron 8mm C-Mount Objektiv 219HB | C-Mount | ?m |
 
 ## Links to lens reviews
 
