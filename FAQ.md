@@ -27,3 +27,4 @@ This could have many reasons, but here's what most people had issues with:
 - Try changing the cable, as they break more often than one would believe
 - Try to use a different SD Card
 - Look at the LED pattern, it should blink once when loading the kernel and three times when it is ready
+- Try to remove `initial_turbo=10` from `/boot/config.txt`
