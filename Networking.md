@@ -12,6 +12,14 @@ Networking requires a future version of Showmewebcam. Please stay tuned. We'll c
 
 - You should be able to SSH to the Pi by issuing this command `ssh -o StrictHostKeyChecking=no  -o UserKnownHostsFile=/dev/null root@piwebcam.local`.
 
+- Alternatively, add this entry to your `~/.ssh/ssh_config`:
+
+```
+Host piwebcam.local
+    StrictHostKeyChecking no
+    UserKnownHostsFile /dev/null
+```
+
 ### On Windows
 
 - Due to some interaction of showmewebcam with Windows that we do not yet understand, you need to disable the webcam functionality for the networking to work. Place a file named `disable-webcam` in the `/boot` partition.
@@ -19,3 +27,7 @@ Networking requires a future version of Showmewebcam. Please stay tuned. We'll c
 - Place a file named `enable-usb-network` that has only the word `RNDIS` in the `/boot` partition.
 
 - You should be able to SSH to the Pi by issuing this command `ssh -o StrictHostKeyChecking=no root@piwebcam.local` on the command prompt.
+
+## Things that you can do
+
+- You can sftp files from and to the webcam.
