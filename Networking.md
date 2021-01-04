@@ -1,6 +1,6 @@
 ## Enable networking
 
-Networking requires a future version of Showmewebcam. Please be tuned to whenever it is available.
+Networking requires a future version of Showmewebcam. Please stay tuned. We'll let you know whenever it is available.
 
 ### On Linux and Mac
 
