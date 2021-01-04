@@ -1,6 +1,6 @@
 ## Enable networking
 
-Networking requires a future version of Showmewebcam. Please stay tuned. We'll let you know whenever it is available.
+Networking requires a future version of Showmewebcam. Please stay tuned. We'll change this page whenever it is available.
 
 ### On Linux and Mac
 
@@ -10,7 +10,7 @@ Networking requires a future version of Showmewebcam. Please stay tuned. We'll l
 
 - If you use Linux, also remember to install `avahi`.
 
-- You should be able to SSH to the Pi by issuing this command `ssh -o StrictHostKeyChecking=no root@piwebcam.local`.
+- You should be able to SSH to the Pi by issuing this command `ssh -o StrictHostKeyChecking=no  -o UserKnownHostsFile=/dev/null root@piwebcam.local`.
 
 ### On Windows
 
