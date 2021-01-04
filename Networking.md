@@ -6,7 +6,7 @@ Networking requires a future version of Showmewebcam. Please stay tuned. We'll c
 
 - Place a file named `enable-usb-network` in the `/boot` partition.
 
-- You need to set up a *link-local* IPv4 address for the host computer. 
+- You need to set up a *link-local* IPv4 address for the host computer.
 
 - If you use Linux, also remember to install `avahi`.
 
