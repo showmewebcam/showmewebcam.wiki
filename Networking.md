@@ -1,0 +1,21 @@
+## Enable networking
+
+Networking requires a future version of Showmewebcam. Please be tuned to whenever it is available.
+
+### On Linux and Mac
+
+- Place a file named `enable-usb-network` in the `/boot` partition.
+
+- You need to set up a *link-local* IPv4 address for the host computer. 
+
+- If you use Linux, also remember to install `avahi`.
+
+- You should be able to SSH to the Pi by issuing this command `ssh -o StrictHostKeyChecking=no root@piwebcam.local`.
+
+### On Windows
+
+- Due to some interaction of showmewebcam with Windows that we do not yet understand, you need to disable the webcam functionality for the networking to work. Place a file named `disable-webcam` in the `/boot` partition.
+
+- Place a file named `enable-usb-network` that has only the word `RNDIS` in the `/boot` partition.
+
+- You should be able to SSH to the Pi by issuing this command `ssh -o StrictHostKeyChecking=no root@piwebcam.local` on the command prompt.
