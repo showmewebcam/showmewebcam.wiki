@@ -32,4 +32,6 @@ Host pwc
 
 - Place a file named `enable-usb-network` that has only the word `RNDIS` in the `/boot` partition.
 
+- You should see a RNDIS device under "Other devices" with a exclamation mark (!) in Device Manager. Click Update driver > "Let me pick" > Network adapters > Microsoft > Remote NDIS Compatible Device.
+
 - You should be able to SSH to the Pi by issuing this command `ssh -o StrictHostKeyChecking=no root@piwebcam.local` on the command prompt.
