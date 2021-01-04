@@ -12,10 +12,12 @@ Networking requires a future version of Showmewebcam. Please stay tuned. We'll c
 
 - You should be able to SSH to the Pi by issuing this command `ssh -o StrictHostKeyChecking=no  -o UserKnownHostsFile=/dev/null root@piwebcam.local`.
 
-- Alternatively, add this entry to your `~/.ssh/ssh_config`:
+- Alternatively, add this entry to your `~/.ssh/config`, then you'll be able to do `ssh pwc`:
 
 ```
-Host piwebcam.local
+Host pwc
+    HostName piwebcam.local
+    User root
     StrictHostKeyChecking no
     UserKnownHostsFile /dev/null
 ```
