@@ -1,6 +1,10 @@
 ## Enable networking
 
-Networking requires a future version of Showmewebcam. Please stay tuned. We'll change this page whenever it is available.
+Networking requires a future version of Showmewebcam that is not currently available.
+Please stay tuned. We'll change this page whenever the feature is merged.
+
+The networking interface is quite a bit more convenient compared to the serial debug interface,
+because it provides the much-loved SSH protocol with SCP.
 
 ### On Linux and Mac
 
@@ -29,7 +33,3 @@ Host pwc
 - Place a file named `enable-usb-network` that has only the word `RNDIS` in the `/boot` partition.
 
 - You should be able to SSH to the Pi by issuing this command `ssh -o StrictHostKeyChecking=no root@piwebcam.local` on the command prompt.
-
-## Things that you can do
-
-- You can sftp files from and to the webcam.
