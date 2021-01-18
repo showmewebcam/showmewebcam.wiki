@@ -28,3 +28,13 @@ This could have many reasons, but here's what most people had issues with:
 - Try to use a different SD Card
 - Look at the LED pattern, it should blink once when loading the kernel and three times when it is ready
 - Try to remove `initial_turbo=10` from `/boot/config.txt` -- If this works for you, please [comment in this thread](https://github.com/showmewebcam/showmewebcam/issues/87).
+
+## How can I record the MJPEG stream into a video file on Linux? ##
+
+To be answered..
+
+On Linux:
+Command line:
+GUI:
+
+On Window:
