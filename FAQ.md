@@ -34,12 +34,19 @@ This could have many reasons, but here's what most people had issues with:
 To be answered in more detail..
 
 On Linux with /dev/video0 being the showmewebcam device:
+
 **First**: Get information about the capabilities with
+
 `ffmpeg -f video4linux2 -list_formats all -i /dev/video0`
+
 or
+
 `v4l2-ctl --list-formats-ext`
+
 **Command line**:
+
 `ffmpeg -f v4l2 -input_format mjpeg -i /dev/video0 -c:v copy video.mkv`
+
 **GUI**:
 
 On Window:
