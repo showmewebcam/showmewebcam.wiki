@@ -79,6 +79,20 @@ https://www.thingiverse.com/thing:4338679
 <br clear="left"/>
 
 
+### Raspberry Pi ZeroCam Cases
+
+<img align="left" width="300px" src="https://media.prusaprinters.org/thumbs/inside/1280x960/media/prints/57680/images/604897_874fae0d-3200-4d3b-9503-5bc87990c7f9/20210221_102527.jpg">
+<img align="right" width="300px" src="https://media.prusaprinters.org/thumbs/inside/1280x960/media/prints/57680/images/604901_a2571a49-7b8a-4886-a8ce-ba3acd4a2f8f/20210221_105218.jpg">
+
+Author: Kelvin Shirley
+
+https://www.prusaprinters.org/prints/57680-pizero-webcam
+
+Design is able to convert between using the ZeroCam (and NOIR version) as well as the fisheye version
+
+<br clear="left"/>
+
+
 ## Buy it
 
 
