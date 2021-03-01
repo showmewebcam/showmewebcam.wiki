@@ -14,7 +14,7 @@ Pentax/Cosmicar 6mm 1.2 | C-Mount | Unusable under 2-2.8 aperture due to aberrat
 Kern Switar 5,5mm 1,6 H8 RX Bolex | C-Mount |
 Tamron 8mm C-Mount Objektiv 219HB | C-Mount |
 Arducam Lens for Raspberry Pi HQ Camera [link](https://www.amazon.com/dp/B088BLZKRG/ref=cm_sw_r_cp_apa_fabc_3B5HAWD487NJR6SJ1CQS?_encoding=UTF8&psc=1)| CS-Mount | A cheap but pretty nice lens. No distortions, no bokeh, perfect for a cheap webcam lense. It does lack aperture and zoom adjust.
-
+Computar T3Z3510CS 3.5-10.5 1:1.0 | CS-Mount | Overall nice lens
 
 ## Links to lens reviews
 
