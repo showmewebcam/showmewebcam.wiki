@@ -107,3 +107,15 @@ https://thepihut.com/products/mounting-plate-for-high-quality-camera
 <br clear="left"/>
 
 
+## Modding existing cameras
+
+
+### Apple iSight
+
+<img align="left" width="300px" src="https://user-images.githubusercontent.com/5281493/113205157-4369d800-926e-11eb-84e2-f419bad6c30e.jpeg">
+
+Author: phenomeus
+
+https://github.com/maxbbraun/pisight/issues/16
+
+<br clear="left"/>
