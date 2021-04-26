@@ -55,4 +55,4 @@ On Window:
 
 After the showmewebcam is connected to the host PC via USB, different combinations of resolutions are advertized. The problem with the pixelated video could be that a low resolutions is picked by the program (e.g. it has been observed sometimes on Windows 10 using MS Teams). You can check that by using the `camera-ctl` tool after logging into the camera via a serial connection.
 
-To fix this, the low resolutions can be removed from the advertized set, as shown in the README
+To fix this, first check that *Video Bitrate* is set to its max. If that does not bring any results, the low resolutions can be removed from the advertized set, as shown in the README
