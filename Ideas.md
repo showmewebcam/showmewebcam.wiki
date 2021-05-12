@@ -1,4 +1,4 @@
-Here are the list of ideas we would like to accomplish for Showmewebcam and just simply hasn't had the bandwidth to do. 
+Here are the list of ideas we would like to accomplish for Showmewebcam and just simply haven't had the bandwidth to do. 
 
 Feel free to add and contact the corresponding mentors if you would like to work on any of those ideas:
 
