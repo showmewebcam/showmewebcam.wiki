@@ -12,7 +12,9 @@ htruong can help you with hardware, setting up buildroot and set up the test env
 
 ## Ethernet muxing
 
-Having the webcam exposing the network interface is nice because you don't have to worry about the slow speed of the serial terminal, and we can implement advanced features to "talk" to the camera via network. That way we can request the camera to, say, capture a picture besides being a webcam, or have it update its firmware without having to take the sd card out. However, accomplishing the feature is tricky on Windows because Windows doesn't want to install the correct driver for the composite USB drvice.
+Having the webcam exposing the network interface is nice because you don't have to worry about the slow speed of the serial terminal, and we can implement advanced features to "talk" to the camera via network. That way we can request the camera to, say, capture a picture besides being a webcam, or have it update its firmware without having to take the sd card out. However, accomplishing the feature is tricky on Windows because Windows doesn't want to install the correct driver for the composite USB device.
+
+There is an [existing PR](https://github.com/showmewebcam/showmewebcam/pull/73) but we still have problems with Windows.
 
 What you probably need to know: bash, windows inf.
 
