@@ -22,7 +22,9 @@ Fun fact: Most of the times, the camera doesn't even crash when you remove the S
 
 ## My Raspberry Pi doesn't work!
 
-This could have many reasons, but here's what most people had issues with:
+This could have many reasons, but in most cases the culprit is either the camera cable or the USB cable. Try to check if they are connected, or even try different cables. Many USB cables can only carry power, so check for that as well.
+
+If you're sure they both work fine, here's what most people had issues with:
 - Try attaching it directly to your computer, ie. not via a USB hub
 - Try changing the cable, as they break more often than one would believe
 - Try to use a different SD Card
