@@ -93,6 +93,16 @@ Design is able to convert between using the ZeroCam (and NOIR version) as well a
 <br clear="left"/>
 
 
+### Slim Raspberry Pi High Quality Camera Case
+
+<img align="left" width="300px" src="https://cdn.thingiverse.com/assets/5f/fa/99/3c/83/featured_preview_1.JPG">
+
+Author: sputniC_42
+
+https://www.thingiverse.com/thing:4560655
+
+<br clear="left"/>
+
 ## Buy it
 
 
