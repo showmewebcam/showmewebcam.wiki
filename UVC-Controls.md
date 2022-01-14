@@ -153,7 +153,9 @@ Byte 2:
 |D14|64   |Digital Multiplier|
 |D15|128  |Digital Multiplier Limit|
 
-Byte 3:
+Byte 3: (NOT SUPPORTED BY KERNEL)
+
+For reference only, the UVC descriptor for processing controls supports this third byte, which is not present in the kernel's uvc gadget implementation. As it is not relevant to webcam operation, no further work was undertaken to add support. To reiterate: The commandline flag `usb_f_uvc.processing_unit_controls=<byte1>,<byte2>` only takes two values!
 
 |bit|value|control|
 |:--|:----|:------|
