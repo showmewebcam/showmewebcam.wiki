@@ -108,7 +108,7 @@ https://www.thingiverse.com/thing:4560655
 
 ### Raspberry Pi Mounting Plate for High Quality Camera
 
-<img align="left" width="300px" src="https://cdn.shopify.com/s/files/1/0176/3274/products/Mount-5_500x.jpg?v=1591023958">
+<img align="left" width="300px" src="https://cdn.shopify.com/s/files/1/0176/3274/products/raspberry-pi-mounting-plate-for-high-quality-camera-the-pi-hut-tph-047-14710345367614_700x.jpg?v=1646239512">
 
 Author: The Pi Hut
 
