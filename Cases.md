@@ -37,7 +37,7 @@ https://www.thingiverse.com/thing:4682726
 
 ### Raspberry pi zero webcam (HQ camera)
 
-<img align="left" width="300px" src="https://media.prusaprinters.org/thumbs/cover/640x480/media/prints/48519/images/482834_2c570e73-eb7e-4750-8199-b908696a0e7b/img_20201209_094320.jpg">
+<img align="left" width="300px" src="https://media.printables.com/media/prints/48519/images/482834_2c570e73-eb7e-4750-8199-b908696a0e7b/thumbs/inside/1600x1200/jpg/img_20201209_094320.webp">
 
 Author: Lilifee
 
@@ -59,7 +59,7 @@ https://www.thingiverse.com/thing:4683196
 
 ### Raspberry Pi HQ Camera Case
 
-<img align="left" width="300px" src="https://media.prusaprinters.org/thumbs/inside/1280x960/media/prints/32718/images/320610_ef87ccc8-62da-48cb-b53a-3db51ef1d8f2/hero-camera.jpg">
+<img align="left" width="300px" src="https://cdn.thingiverse.com/assets/22/c5/61/bb/d6/large_display_hero-camera.jpg">
 
 Author: Adafruit
 
@@ -81,10 +81,9 @@ https://www.thingiverse.com/thing:4338679
 
 ### Raspberry Pi ZeroCam Cases
 
-<img align="left" width="300px" src="https://media.prusaprinters.org/thumbs/inside/1280x960/media/prints/57680/images/604897_874fae0d-3200-4d3b-9503-5bc87990c7f9/20210221_102527.jpg">
-<img align="right" width="300px" src="https://media.prusaprinters.org/thumbs/inside/1280x960/media/prints/57680/images/604901_a2571a49-7b8a-4886-a8ce-ba3acd4a2f8f/20210221_105218.jpg">
+<img align="left" width="300px" src="https://media.printables.com/media/prints/57680/images/604901_a2571a49-7b8a-4886-a8ce-ba3acd4a2f8f/thumbs/cover/320x240/jpg/20210221_105218.webp">
 
-Author: Kelvin Shirley
+Author: smartroad
 
 https://www.prusaprinters.org/prints/57680-pizero-webcam
 
